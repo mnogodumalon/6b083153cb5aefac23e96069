@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "language": "de",
+  "understanding": {
+    "summary": "Besucher des Tags der offenen Tür scannen am Eingang einen QR-Code und tragen sich ohne Anmeldung auf einer öffentlichen Seite ein: Vorname, Nachname, Ort und ihr Interesse (Möbel, Küche, Innenausbau, Ausbildung, auch mehrere). Optional hinterlassen sie eine Nachricht. In der Übersicht siehst du den QR-Code und den Link zur Seite zum Ausdrucken, die Zahl der eingetragenen Besucher und die Verteilung nach Interesse.",
+    "outside_users": [
+      {
+        "who": "Besucher",
+        "does": "tragen sich per QR-Code ohne Anmeldung mit Name, Ort, Interessen und optionaler Nachricht ein"
+      }
+    ],
+    "roles": [
+      "Inhaber der Schreinerei",
+      "Mitarbeiter am Eingang"
+    ],
+    "main_tasks": [
+      "Besucher tragen sich selbst ein",
+      "QR-Code und Link zur Eintragsseite ausdrucken",
+      "Besucherzahl und Verteilung nach Interesse ansehen"
+    ],
+    "platform_roles": [
+      {
+        "persona": "Inhaber der Schreinerei",
+        "role": "administrator",
+        "apps": [
+          "besuchereintrag"
+        ]
+      },
+      {
+        "persona": "Mitarbeiter am Eingang",
+        "role": "standard",
+        "apps": [
+          "besuchereintrag"
+        ]
+      }
+    ],
+    "wish_kind": "plain",
+    "wish_signals": []
+  },
+  "flows": [],
+  "public_pages": [
+    {
+      "slug": "besucher-eintragen",
+      "purpose": "Besucher scannen am Eingang den QR-Code und tragen sich ohne Anmeldung ein: Vorname, Nachname, Ort, Interessen (Möbel, Küche, Innenausbau, Ausbildung, auch mehrere) und optional eine Nachricht.",
+      "publish": true,
+      "lists": [],
+      "creates": [
+        {
+          "entity": "besuchereintrag",
+          "fields": {
+            "vorname": "user",
+            "nachname": "user",
+            "ort": "user",
+            "interessen": "user",
+            "nachricht": "user"
+          },
+          "fixed": {}
+        }
+      ],
+      "visitor_fields": [],
+      "page_sets": [],
+      "record_key": {},
+      "editable": {},
+      "edit_own": false,
+      "link_param": null,
+      "door_per_record": null,
+      "vote": null,
+      "brief": "# Public page `besucher-eintragen`\nBesucher scannen am Eingang den QR-Code und tragen sich ohne Anmeldung ein: Vorname, Nachname, Ort, Interessen (Möbel, Küche, Innenausbau, Ausbildung, auch mehrere) und optional eine Nachricht.\n\n## Creates (declare exactly these in the surface)\n- `besuchereintrag`: visitor fields `vorname`, `nachname`, `ort`, `interessen`, `nachricht`\n\n## Availability — mechanical, write nothing for it\nA picker (`useRecordSearch`) never offers a record another record already takes (a booked slot) — the layer leaves it out. To SHOW booked periods, call `useOccupancy(port, '<entity>')` and hand `blocked` to AvailabilityRangePicker; the integration gives the page exactly that read (dates or the reference, never who booked). Never declare a list of bookings with names or contacts to work availability out yourself.\n\nPublish: never from here — every page starts as a draft; the owner publishes it under Verwaltung → Öffentliche Seiten after the build (the plan wishes it published)\n"
+    }
+  ],
+  "tools": [],
+  "covered_by_platform": [
+    {
+      "wish": "Verteilung der Besucher nach Interesse",
+      "feature": "distribution_view"
+    }
+  ],
+  "ownership": {},
+  "dashboard": {
+    "focus": [
+      "Anzahl der eingetragenen Besucher",
+      "Verteilung der Besucher nach Interesse",
+      "QR-Code und Link zur Eintragsseite direkt in der Übersicht, druckbar"
+    ],
+    "hints": [
+      "QR-Code groß und gut druckbar darstellen",
+      "Link zur öffentlichen Eintragsseite neben dem QR-Code anzeigen",
+      "Verteilung als einfache Balken je Interesse zeigen"
+    ],
+    "views": [],
+    "writes": [],
+    "wishes": []
+  }
+}

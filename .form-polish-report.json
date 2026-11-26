@@ -1,0 +1,10 @@
+{
+  "entities": {
+    "Besuchereintrag": {
+      "placeholders_set": 4,
+      "defaults_keys": [],
+      "computed_keys": [],
+      "reason": "Besuchereintrag enthält nur Text- und Auswahlfelder ohne Zahlen oder Datumspaare, daher keine Formeln und keine sinnvollen Standardwerte."
+    }
+  }
+}

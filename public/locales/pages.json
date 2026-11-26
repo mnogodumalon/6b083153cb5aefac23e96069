@@ -1,0 +1,22 @@
+{
+  "pages": {
+    "en": {
+      "Besucher": "Visitors",
+      "Besucher eintragen": "Register visitor",
+      "Besucher nach Interesse": "Visitors by interest",
+      "Besucher scannen den Code am Eingang und tragen sich ohne Anmeldung ein.": "Visitors scan the code at the entrance and sign in without registration.",
+      "Interesse": "Interest",
+      "Mit Nachricht": "With message",
+      "Noch hat sich niemand eingetragen — drucke den QR-Code aus und häng ihn am Eingang auf.": "No one has signed in yet — print the QR code and hang it up at the entrance.",
+      "Noch keine Einträge — der erste Besucher fehlt noch.": "No entries yet — the first visitor is still missing.",
+      "Noch keine Nachricht": "No messages yet",
+      "QR-Code drucken": "Print QR code",
+      "QR-Code zum Eintragen": "QR code for sign-in",
+      "Zuletzt eingetragen": "Last signed in",
+      "Zuletzt eingetragen: {0} — {1} insgesamt.": "Last signed in: {0} — {1} in total.",
+      "haben etwas hinterlassen": "left something",
+      "haben sich eingetragen": "have signed in"
+    }
+  },
+  "v": 1
+}
