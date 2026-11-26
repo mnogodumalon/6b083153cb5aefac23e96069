@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "pages": [
+    {
+      "slug": "besucher-eintragen",
+      "component": "BesucherEintragen",
+      "title": "Besucher eintragen",
+      "endpoints": [
+        {
+          "entity": "besuchereintrag",
+          "op": "create",
+          "fields": [
+            "vorname",
+            "nachname",
+            "ort",
+            "interessen",
+            "nachricht"
+          ]
+        }
+      ]
+    }
+  ]
+}
